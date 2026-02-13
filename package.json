@@ -15,7 +15,7 @@
     "monaco-editor": "^0.18.1",
     "react": "^16.11.0",
     "react-dom": "^16.11.0",
-    "react-scripts": "3.2.0",
+    "react-scripts": "5.0.1",
     "svg-pan-zoom": "github:ariutta/svg-pan-zoom",
     "typescript": "3.6.4"
   },
